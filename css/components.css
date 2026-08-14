@@ -1,0 +1,1503 @@
+/*==================================================
+        INDOVARIS COMPONENTS CSS
+====================================================*/
+
+/*==================================================
+        SECTION
+====================================================*/
+
+.section{
+
+    padding:120px 0;
+
+}
+
+.section-light{
+
+    background:#ffffff;
+
+}
+
+.section-gray{
+
+    background:#F8FAFC;
+
+}
+
+.section-dark{
+
+    background:#08111F;
+
+}
+
+/*==================================================
+        SECTION TITLE
+====================================================*/
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.section-title span{
+
+    display:inline-block;
+
+    color:#2563EB;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:15px;
+
+}
+
+.section-title h2{
+
+    font-size:48px;
+
+    color:#0A2540;
+
+    margin-bottom:20px;
+
+}
+
+.section-title p{
+
+    max-width:760px;
+
+    margin:auto;
+
+    color:#64748B;
+
+    font-size:17px;
+
+}
+
+/*==================================================
+        COMMON CARD
+====================================================*/
+
+.card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+/*==================================================
+        ICON CARD
+====================================================*/
+
+.icon-card{
+
+    text-align:center;
+
+}
+
+.icon-card img{
+
+    width:70px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+}
+
+.icon-card h3{
+
+    margin-bottom:18px;
+
+}
+
+.icon-card p{
+
+    color:#64748B;
+
+}
+
+/*==================================================
+        FEATURE CARD
+====================================================*/
+
+.feature-card{
+
+    background:#F8FAFC;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    transition:.35s;
+
+}
+
+.feature-card:hover{
+
+    border-color:#2563EB;
+
+    transform:translateY(-8px);
+
+}
+
+/*==================================================
+        GLASS CARD
+====================================================*/
+
+.glass-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    padding:35px;
+
+}
+
+/*==================================================
+        BADGES
+====================================================*/
+
+.badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.badge-primary{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+.badge-success{
+
+    background:#10B981;
+
+    color:#fff;
+
+}
+
+.badge-warning{
+
+    background:#F59E0B;
+
+    color:#fff;
+
+}
+
+.badge-danger{
+
+    background:#EF4444;
+
+    color:#fff;
+
+}
+
+/*==================================================
+        BUTTON GROUP
+====================================================*/
+
+.button-group{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================================
+        INPUTS
+====================================================*/
+
+.form-group{
+
+    margin-bottom:25px;
+
+}
+
+.form-control{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.35s;
+
+}
+
+.form-control:focus{
+
+    border-color:#2563EB;
+
+    box-shadow:0 0 0 4px rgba(37,99,235,.10);
+
+}
+
+textarea.form-control{
+
+    resize:none;
+
+    min-height:160px;
+
+}
+
+/*==================================================
+        CONTACT CARD
+====================================================*/
+
+.contact-card{
+
+    display:flex;
+
+    gap:18px;
+
+    align-items:flex-start;
+
+    margin-bottom:30px;
+
+}
+
+.contact-icon{
+
+    width:60px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    font-size:24px;
+
+}
+
+.contact-content h4{
+
+    margin-bottom:8px;
+
+}
+
+.contact-content p{
+
+    color:#64748B;
+
+}
+
+/*==================================================
+        TEAM CARD
+====================================================*/
+
+.team-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.team-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.team-card img{
+
+    width:100%;
+
+}
+
+.team-card-content{
+
+    padding:25px;
+
+}
+
+.team-card-content h3{
+
+    margin-bottom:8px;
+
+}
+
+.team-card-content span{
+
+    color:#2563EB;
+
+    display:block;
+
+    margin-bottom:15px;
+
+}
+
+/*==================================================
+        PRICING CARD
+====================================================*/
+
+.pricing-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    padding:45px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.pricing-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.price{
+
+    font-size:52px;
+
+    color:#2563EB;
+
+    margin:25px 0;
+
+}
+
+.pricing-card ul{
+
+    margin:30px 0;
+
+}
+
+.pricing-card ul li{
+
+    margin-bottom:12px;
+
+}
+
+/*==================================================
+        TABLE
+====================================================*/
+
+.table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.table th{
+
+    background:#2563EB;
+
+    color:#fff;
+
+    padding:16px;
+
+}
+
+.table td{
+
+    padding:16px;
+
+    border-bottom:1px solid #E2E8F0;
+
+}
+
+.table tr:hover{
+
+    background:#F8FAFC;
+
+}
+/*====================================================
+                NEWSLETTER
+=====================================================*/
+
+.newsletter{
+
+    background:linear-gradient(135deg,#0A2540,#2563EB);
+
+    padding:60px;
+
+    border-radius:24px;
+
+    text-align:center;
+
+    color:#fff;
+
+}
+
+.newsletter h2{
+
+    color:#fff;
+
+    margin-bottom:15px;
+
+}
+
+.newsletter p{
+
+    color:#DBEAFE;
+
+    margin-bottom:35px;
+
+}
+
+.newsletter-form{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.newsletter-form input{
+
+    width:420px;
+
+    max-width:100%;
+
+    padding:16px 20px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.newsletter-form button{
+
+    padding:16px 34px;
+
+}
+
+/*====================================================
+                SEARCH BOX
+=====================================================*/
+
+.search-box{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    padding:16px 55px 16px 18px;
+
+    border:1px solid #CBD5E1;
+
+    border-radius:50px;
+
+    outline:none;
+
+}
+
+.search-box button{
+
+    position:absolute;
+
+    right:5px;
+
+    top:5px;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+/*====================================================
+                BREADCRUMB
+=====================================================*/
+
+.breadcrumb{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+.breadcrumb a{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+.breadcrumb span{
+
+    color:#94A3B8;
+
+}
+
+/*====================================================
+                PAGINATION
+=====================================================*/
+
+.pagination{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-top:50px;
+
+}
+
+.pagination a{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    border:1px solid #E2E8F0;
+
+    transition:.35s;
+
+}
+
+.pagination a:hover,
+
+.pagination .active{
+
+    background:#2563EB;
+
+    color:#fff;
+
+    border-color:#2563EB;
+
+}
+
+/*====================================================
+                ACCORDION
+=====================================================*/
+
+.accordion{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.accordion-item{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    background:#fff;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+
+}
+
+.accordion-header{
+
+    padding:22px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.accordion-body{
+
+    padding:0 22px 22px;
+
+    color:#64748B;
+
+}
+
+/*====================================================
+                TABS
+=====================================================*/
+
+.tabs{
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+.tab{
+
+    padding:12px 26px;
+
+    border-radius:50px;
+
+    background:#F8FAFC;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+.tab.active,
+
+.tab:hover{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+/*====================================================
+                PROGRESS BAR
+=====================================================*/
+
+.progress{
+
+    margin-bottom:25px;
+
+}
+
+.progress-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:8px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    border-radius:20px;
+
+    background:#E2E8F0;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+/*====================================================
+                COUNTER
+=====================================================*/
+
+.counter{
+
+    text-align:center;
+
+    padding:30px;
+
+}
+
+.counter h2{
+
+    font-size:52px;
+
+    color:#2563EB;
+
+}
+
+.counter p{
+
+    color:#64748B;
+
+}
+
+/*====================================================
+                TIMELINE
+=====================================================*/
+
+.timeline-list{
+
+    position:relative;
+
+    margin-top:40px;
+
+}
+
+.timeline-list::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:25px;
+
+    top:0;
+
+    width:3px;
+
+    height:100%;
+
+    background:#2563EB;
+
+}
+
+.timeline-item{
+
+    position:relative;
+
+    padding-left:70px;
+
+    margin-bottom:40px;
+
+}
+
+.timeline-item::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:15px;
+
+    top:0;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#2563EB;
+
+}
+
+.timeline-item h4{
+
+    margin-bottom:10px;
+
+}
+
+.timeline-item p{
+
+    color:#64748B;
+
+}
+
+/*====================================================
+                VIDEO CARD
+=====================================================*/
+
+.video-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.video-card img{
+
+    width:100%;
+
+}
+
+.video-play{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+}
+
+/*====================================================
+                MODAL
+=====================================================*/
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.65);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.modal-content{
+
+    width:90%;
+
+    max-width:700px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+}
+
+.modal.show{
+
+    display:flex;
+
+}
+/*====================================================
+                PORTFOLIO CARD
+=====================================================*/
+
+.portfolio-item{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.portfolio-item:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.portfolio-item img{
+
+    width:100%;
+
+    display:block;
+
+}
+
+.portfolio-body{
+
+    padding:25px;
+
+}
+
+.portfolio-body h3{
+
+    margin-bottom:12px;
+
+}
+
+.portfolio-body p{
+
+    color:#64748B;
+
+    margin-bottom:20px;
+
+}
+
+.portfolio-tags{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+}
+
+.portfolio-tags span{
+
+    padding:8px 16px;
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/*====================================================
+                SERVICE ITEM
+=====================================================*/
+
+.service-item{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+.service-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    flex-shrink:0;
+
+}
+
+.service-content h3{
+
+    margin-bottom:12px;
+
+}
+
+.service-content p{
+
+    color:#64748B;
+
+}
+
+/*====================================================
+                TEAM SOCIAL
+=====================================================*/
+
+.team-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.team-social a{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#F8FAFC;
+
+    color:#2563EB;
+
+    transition:.35s;
+
+}
+
+.team-social a:hover{
+
+    background:#2563EB;
+
+    color:#fff;
+
+}
+
+/*====================================================
+                CONTACT FORM
+=====================================================*/
+
+.contact-form{
+
+    background:#fff;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+.contact-form h3{
+
+    margin-bottom:25px;
+
+}
+
+.contact-form .btn-primary{
+
+    width:100%;
+
+}
+
+/*====================================================
+                ALERTS
+=====================================================*/
+
+.alert{
+
+    padding:18px 20px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+    font-weight:500;
+
+}
+
+.alert-success{
+
+    background:#ECFDF5;
+
+    color:#059669;
+
+    border-left:5px solid #10B981;
+
+}
+
+.alert-warning{
+
+    background:#FFFBEB;
+
+    color:#D97706;
+
+    border-left:5px solid #F59E0B;
+
+}
+
+.alert-danger{
+
+    background:#FEF2F2;
+
+    color:#DC2626;
+
+    border-left:5px solid #EF4444;
+
+}
+
+.alert-info{
+
+    background:#EFF6FF;
+
+    color:#2563EB;
+
+    border-left:5px solid #2563EB;
+
+}
+
+/*====================================================
+                TOAST
+=====================================================*/
+
+.toast{
+
+    position:fixed;
+
+    bottom:30px;
+
+    right:30px;
+
+    background:#111827;
+
+    color:#fff;
+
+    padding:18px 25px;
+
+    border-radius:12px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.25);
+
+    z-index:99999;
+
+    display:none;
+
+}
+
+.toast.show{
+
+    display:block;
+
+}
+
+/*====================================================
+                LOADER
+=====================================================*/
+
+.loader{
+
+    width:55px;
+
+    height:55px;
+
+    border:5px solid #E2E8F0;
+
+    border-top:5px solid #2563EB;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin:auto;
+
+}
+
+/*====================================================
+                DIVIDERS
+=====================================================*/
+
+.divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:#E2E8F0;
+
+    margin:40px 0;
+
+}
+
+.divider-dark{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+/*====================================================
+                IMAGE BOX
+=====================================================*/
+
+.image-box{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+}
+
+.image-box img{
+
+    width:100%;
+
+    transition:.45s;
+
+}
+
+.image-box:hover img{
+
+    transform:scale(1.08);
+
+}
+
+/*====================================================
+                SHADOW UTILITIES
+=====================================================*/
+
+.shadow-sm{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.shadow-md{
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+}
+
+.shadow-lg{
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+/*====================================================
+                BORDER RADIUS
+=====================================================*/
+
+.radius-sm{
+
+    border-radius:10px;
+
+}
+
+.radius-md{
+
+    border-radius:16px;
+
+}
+
+.radius-lg{
+
+    border-radius:24px;
+
+}
+
+.radius-xl{
+
+    border-radius:40px;
+
+}
+
+/*====================================================
+                FLEX UTILITIES
+=====================================================*/
+
+.flex{
+
+    display:flex;
+
+}
+
+.flex-column{
+
+    flex-direction:column;
+
+}
+
+.flex-wrap{
+
+    flex-wrap:wrap;
+
+}
+
+.justify-center{
+
+    justify-content:center;
+
+}
+
+.justify-between{
+
+    justify-content:space-between;
+
+}
+
+.align-center{
+
+    align-items:center;
+
+}
+
+.gap-10{
+
+    gap:10px;
+
+}
+
+.gap-20{
+
+    gap:20px;
+
+}
+
+.gap-30{
+
+    gap:30px;
+
+}
+
+/*====================================================
+                DISPLAY UTILITIES
+=====================================================*/
+
+.d-none{
+
+    display:none;
+
+}
+
+.d-block{
+
+    display:block;
+
+}
+
+.d-inline{
+
+    display:inline-block;
+
+}
+
+.w-100{
+
+    width:100%;
+
+}
+
+.h-100{
+
+    height:100%;
+
+}
